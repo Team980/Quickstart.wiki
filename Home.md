@@ -1,6 +1,3 @@
-# Quickstart
-Making a new project? Start here!
-
 ## How to use this project
 First, download the project and copy it into your working directory.
 
