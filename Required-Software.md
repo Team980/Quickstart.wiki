@@ -1,4 +1,5 @@
 * [Git for Windows](https://git-scm.com/)
+   * If you don't have a text editor, install Notepad++ first
 * [FRC JDK 11](https://github.com/wpilibsuite/frc-openjdk-windows/releases) (for Java teams)
 * [IntelliJ IDEA](https://www.jetbrains.com/idea/) or another compatible IDE, such as Eclipse or Visual Studio
 * [FRC Driver Station](http://www.ni.com/download/first-robotics-software-2017/7904/en/)
